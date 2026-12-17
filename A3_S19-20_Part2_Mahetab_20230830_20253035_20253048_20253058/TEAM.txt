@@ -1,0 +1,27 @@
+// Team Member details and who did which part of the code (Assignment 3 - Part 2)
+SECTION:       S19-20
+TA:            Mahetab
+ZIP_FILE:      A3_S19-20_Part2_Mahetab_20230830_20253035_20253048_20253058.zip
+
+ID1:           20230830
+NAME1:         Mohamed Emadeldin Ibrahim
+ROLE1:         Individual Games #1 (SUS) & #2 (Four-in-a-Row) + Smart AI, Unified Menu (main.cpp), Group #9 (Numerical)
+FILES1:        SUS_Game.h, SUS_Game.cpp, FourInRow_Game.h, FourInRow_Game.cpp, Numerical_TTT.h, main.cpp
+
+ID2:           20253035
+NAME2:         Abdullah Mohamed
+ROLE2:         Individual Games #3 (5x5 Tic-Tac-Toe) & #4 (Word Tic-Tac-Toe) + Smart AI, Group #11 (Infinity), Starter XO
+FILES2:        FiveByFive_Game.h, FiveByFive_Game.cpp, WordXO_Game.h, WordXO_Game.cpp, dic.txt, Infinity_TTT.h, XO_Game.h, XO_Game.cpp
+
+ID3:           20253048
+NAME3:         Ahmed taj Elasfiya
+ROLE3:         Individual Games #5 (Misere Tic-Tac-Toe) & #6 (Diamond Tic-Tac-Toe) + Smart AI, Group #13 (Memory)
+FILES3:        Misere_Game.h, Misere_Game.cpp, Diamond_Game.h, Diamond_Game.cpp, Memory_TTT.h, Memory_TTT.cpp
+
+ID4:           20253058
+NAME4:         Abdelmoneim Hussein
+ROLE4:         Individual Games #7 (4x4 Tic-Tac-Toe) & #8 (Pyramid Tic-Tac-Toe) + Smart AI, Group Win32 GUI, Part 2 Report
+FILES4:        FourByFour_Game.h, FourByFour_Game.cpp, Pyramid_Game.h, Pyramid_Game.cpp, App_Windows.cpp, A3_Part2_Report.pdf
+
+FRAMEWORK:     BoardGame_Framework.h (Unmodified - Open/Closed Principle)
+GITHUB:        https://github.com/20253058-hash/Assignment.3.git
